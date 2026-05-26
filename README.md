@@ -169,3 +169,5 @@ Indicador multifuncional para MetaTrader 4 que combina **ZigZag**, niveles de **
 Con un valor alto de historial (`History`), este indicador exige muchos recursos. Pruebe siempre en una cuenta demo antes de operar en real.
 
 📌 *Desarrollado para MetaTrader 4 | Versión 12*
+
+<img width="1544" height="825" alt="XAUUSDM5" src="https://github.com/user-attachments/assets/a73033c3-87fd-4db2-9c55-66bf34d756f6" />
